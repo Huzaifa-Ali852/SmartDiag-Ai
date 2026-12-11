@@ -52,7 +52,7 @@ Then edit `.env`:
 
 ```
 GEMINI_API_KEY=your-key-here
-GEMINI_MODEL=gemini-3.5-flash
+GEMINI_MODEL=gemini-3.5-flash-lite
 PORT=8000
 ```
 
