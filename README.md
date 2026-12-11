@@ -62,7 +62,7 @@ PORT=8000
 ### 3. Run the server
 
 ```bash
-npm start
+npm.cmd start
 ```
 
 The app opens automatically at **http://localhost:8000**.
