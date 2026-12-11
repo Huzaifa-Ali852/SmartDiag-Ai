@@ -52,7 +52,7 @@ Then edit `.env`:
 
 ```
 GEMINI_API_KEY=your-key-here
-GEMINI_MODEL=gemini-2.5-flash
+GEMINI_MODEL=gemini-3.5-flash
 PORT=8000
 ```
 
@@ -118,4 +118,4 @@ Set `GEMINI_API_KEY` as an environment variable in your hosting platform's dashb
 
 ## License
 
-MIT — Hackathon Project
+Devfest project
